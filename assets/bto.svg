@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="145" viewBox="0 0 190 145" role="img" aria-label="BTO Tracker - Live demo">
+<rect x="1" y="1" width="188" height="143" rx="11" fill="#101b22" stroke="#43616b"/>
+<g transform="translate(77 15)" stroke="#44dfc4" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M6 26V10h8v16m0 0V3h8v23M22 26V12h8v14M3 27h30 M9 14h2m-2 5h2m6-12h2m-2 5h2m-2 5h2m-2 5h2m6-6h2m-2 5h2"/></g>
+<g font-family="Verdana, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f5f8"><text x="95" y="78">BTO Tracker</text></g>
+<rect x="16" y="102" width="158" height="28" rx="6" fill="#12443d" stroke="#237d6c"/><text x="95" y="120" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="12" fill="#e6fff9">Live demo ↗</text></svg>
