@@ -20,7 +20,7 @@ Explore what I've been building.
   <a href="https://jun-26-bto-berlayar-tracker.pages.dev/"><img src="assets/bto.svg" width="23%" alt="BTO Tracker — Live demo"></a>
   <a href="https://github.com/dtjm26/pace-and-reset"><img src="assets/pace.svg" width="23%" alt="Pace &amp; Reset — View repository"></a>
   <a href="https://github.com/dtjm26/cats-assignment"><img src="assets/cats.svg" width="23%" alt="CATS Spring Boot — View repository"></a>
-  <img src="assets/hackathon.svg" width="23%" alt="Hackathon project — Coming soon">
+  <a href="https://github.com/syahmulaziz/lioncity-ai-salesops"><img src="assets/hackathon.svg" width="23%" alt="LionCity AI SalesOps — View hackathon project"></a>
 </p>
 
 ## A little about me
@@ -41,7 +41,16 @@ Explore what I've been building.
 | [🏙️ **BTO Tracker** ↗](https://jun-26-bto-berlayar-tracker.pages.dev/) | Housing analytics, automated data refreshes, interactive unit maps and 3D flat exploration. |
 | [🏃 **Pace & Reset** ↗](https://github.com/dtjm26/pace-and-reset) | A team-built Android running and sleep tracker with a .NET API, MySQL and a local AI assistant. |
 | [☕ **CATS — Spring Boot** ↗](https://github.com/dtjm26/cats-assignment) | A team-built course application tracking system with approvals and training allowance management. |
-| 💡 **Hackathon Project** | Details to come. |
+| [💡 **LionCity AI SalesOps** ↗](https://github.com/syahmulaziz/lioncity-ai-salesops) | Team hackathon: a WhatsApp-based B2B AI sales agent with tool-grounded responses and human-in-the-loop approvals. My focus was AI agent behaviour and conversation orchestration. |
+
+### LionCity AI SalesOps — my contribution
+
+- **AI agent & conversation:** implemented multi-turn enquiry state, intent and tool selection, product/FAQ enquiries, guest-customer handling and deterministic sales-priority classification.
+- **Grounding & guardrails:** separated customer/model input from verified business facts; hardened catalogue, pricing, delivery and quotation responses, and kept sales priority separate from human approval.
+- **Workflow reliability:** added discount-rejection handling, delivery-to-order confirmation and fresh inventory verification across transactions; contributed regression tests covering these workflows.
+- **Local AI exploration:** experimented with Langflow and Ollama (`qwen2.5:7b`) to prototype intent routing and multi-turn lead-state extraction, using Python-based product lookup and rule-based lead qualification. I also tried `qwen3:4b` locally to draft pytest test cases. These were separate experiments; the integrated team solution used Claude through the hackathon LLM gateway.
+
+[Team project](https://github.com/syahmulaziz/lioncity-ai-salesops) · [Early Python prototype](https://github.com/dtjm26/sales-triage-agent) · [My merged PRs](https://github.com/syahmulaziz/lioncity-ai-salesops/pulls?q=is%3Apr+author%3Adtjm26+is%3Amerged) · [Team demo](https://youtu.be/jv7ywmM-I34)
 
 ## Skills
 
