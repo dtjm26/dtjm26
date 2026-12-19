@@ -45,12 +45,14 @@ Explore what I've been building.
 
 ### LionCity AI SalesOps — my contribution
 
+[![View project repository](https://img.shields.io/badge/View%20project%20repository-17695D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/syahmulaziz/lioncity-ai-salesops) [![View my early prototype](https://img.shields.io/badge/View%20my%20early%20prototype-234E60?style=for-the-badge&logo=python&logoColor=white)](https://github.com/dtjm26/sales-triage-agent) [![Watch team demo](https://img.shields.io/badge/Watch%20team%20demo-BB2834?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/jv7ywmM-I34)
+
 - **AI agent & conversation:** implemented multi-turn enquiry state, intent and tool selection, product/FAQ enquiries, guest-customer handling and deterministic sales-priority classification.
 - **Grounding & guardrails:** separated customer/model input from verified business facts; hardened catalogue, pricing, delivery and quotation responses, and kept sales priority separate from human approval.
 - **Workflow reliability:** added discount-rejection handling, delivery-to-order confirmation and fresh inventory verification across transactions; contributed regression tests covering these workflows.
 - **Local AI exploration:** experimented with Langflow and Ollama (`qwen2.5:7b`) to prototype intent routing and multi-turn lead-state extraction, using Python-based product lookup and rule-based lead qualification. I also tried `qwen3:4b` locally to draft pytest test cases. These were separate experiments; the integrated team solution used Claude through the hackathon LLM gateway.
 
-[Team project](https://github.com/syahmulaziz/lioncity-ai-salesops) · [Early Python prototype](https://github.com/dtjm26/sales-triage-agent) · [My merged PRs](https://github.com/syahmulaziz/lioncity-ai-salesops/pulls?q=is%3Apr+author%3Adtjm26+is%3Amerged) · [Team demo](https://youtu.be/jv7ywmM-I34)
+[View my merged pull requests ↗](https://github.com/syahmulaziz/lioncity-ai-salesops/pulls?q=is%3Apr+author%3Adtjm26+is%3Amerged)
 
 ## Skills
 
