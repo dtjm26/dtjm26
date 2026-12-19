@@ -50,7 +50,7 @@ Explore what I've been building.
 - **AI agent & conversation:** implemented multi-turn enquiry state, intent and tool selection, product/FAQ enquiries, guest-customer handling and deterministic sales-priority classification.
 - **Grounding & guardrails:** separated customer/model input from verified business facts; hardened catalogue, pricing, delivery and quotation responses, and kept sales priority separate from human approval.
 - **Workflow reliability:** added discount-rejection handling, delivery-to-order confirmation and fresh inventory verification across transactions; contributed regression tests covering these workflows.
-- **Local AI exploration:** experimented with Langflow and Ollama (`qwen2.5:7b`) to prototype intent routing and multi-turn lead-state extraction, using Python-based product lookup and rule-based lead qualification. I also tried `qwen3:4b` locally to draft pytest test cases. These were separate experiments; the integrated team solution used Claude through the hackathon LLM gateway.
+- **Local AI exploration:** experimented with Langflow and Ollama (`qwen2.5:7b`) to prototype intent routing and multi-turn lead-state extraction, using Python-based product lookup and rule-based lead qualification. I also tried `qwen3:4b` locally to draft pytest test cases. Explored local LLM development using Ollama, Qwen and Langflow, while contributing to the team’s integrated AI sales agent through Kiro-assisted development, using the hackathon LLM gateway for model inference.
 
 [View my merged pull requests ↗](https://github.com/syahmulaziz/lioncity-ai-salesops/pulls?q=is%3Apr+author%3Adtjm26+is%3Amerged)
 
