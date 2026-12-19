@@ -29,8 +29,8 @@ Explore what I've been building.
 
 - Building practical software solutions
 - Exploring software engineering and AI
-- Learning by doing
-- Always curious
+- Tinkering, experimenting and learning
+- Always a work in progress
 
 <br clear="both">
 
